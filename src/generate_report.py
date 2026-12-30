@@ -372,9 +372,10 @@ def main():
     meta_rows = [
         ("课程名称", "机器学习实践"),
         ("选题数据集", "Tennessee Eastman (TE) 工业过程基准数据集（Braatz 标准版）"),
-        ("学生姓名", "__________________（提交前请填写）"),
-        ("学    号", "__________________（提交前请填写）"),
-        ("专业班级", "__________________（提交前请填写）"),
+        ("学    院", "信息科学与技术学院"),
+        ("专业班级", "智能2402"),
+        ("学    号", "2024040338"),
+        ("学生姓名", "易睿恒"),
         ("提交邮箱", "506483740@qq.com"),
         ("代码与数据", GITHUB_URL),
         ("完成日期", "2026 年 12 月 30 日"),
@@ -389,8 +390,8 @@ def main():
         c1.width = Cm(11.0)
         set_cell_shading(c0, HEX_LIGHT_BG)
         set_cell_shading(c1, "FFFFFF")
-        set_cell_margins(c0, top=75, bottom=75, left=140, right=120)
-        set_cell_margins(c1, top=75, bottom=75, left=140, right=120)
+        set_cell_margins(c0, top=62, bottom=62, left=140, right=120)
+        set_cell_margins(c1, top=62, bottom=62, left=140, right=120)
         p0 = c0.paragraphs[0]
         p0.alignment = WD_ALIGN_PARAGRAPH.CENTER
         r0 = p0.add_run(k)
