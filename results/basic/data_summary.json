@@ -1,0 +1,31 @@
+{
+  "n_features": 52,
+  "n_classes": 22,
+  "classification_train_rows": 10580,
+  "classification_test_rows": 17760,
+  "missing_values": 0,
+  "pca_2d_explained_variance": [
+    0.27633547663310976,
+    0.21034476068818733
+  ],
+  "prediction_target": "XMEAS(7)",
+  "prediction_target_desc_cn": "反应器压力",
+  "prediction_target_unit": "kPa gauge",
+  "prediction_train_rows": 8180,
+  "prediction_val_rows": 2400,
+  "prediction_test_rows": 2400,
+  "top_corr_features_with_target": {
+    "XMEAS(13)": 0.9963540338255344,
+    "XMEAS(16)": 0.9911071553767073,
+    "XMEAS(11)": 0.898326671883938,
+    "XMEAS(35)": 0.8922139130140564,
+    "XMEAS(33)": 0.8733071688905666,
+    "XMEAS(27)": 0.8535470507811722,
+    "XMEAS(36)": 0.809434668947815,
+    "XMEAS(20)": 0.7930595733285601,
+    "XMV(2)": 0.7825041669797592,
+    "XMEAS(24)": 0.7534735278381617,
+    "XMEAS(30)": 0.7376163907758848,
+    "XMEAS(25)": 0.730940132051126
+  }
+}
